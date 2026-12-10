@@ -1,0 +1,2 @@
+Bienvenue dans le TP15 Java.
+Nous apprenons les expressions Lambda.
